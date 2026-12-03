@@ -1,0 +1,12 @@
+# robots.txt — vibe-music.cc.cd
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /auth/
+Disallow: /*?utm_
+Disallow: /*?yclid=
+Disallow: /*?gclid=
+
+Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&yclid&gclid&fbclid /
+
+Sitemap: https://vibe-music.cc.cd/sitemap.xml
